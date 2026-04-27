@@ -9,11 +9,11 @@ import (
 	"testing"
 	"time"
 
+	"github.com/gin-gonic/gin"
+	"github.com/golang-jwt/jwt/v5"
 	"github.com/egocucumber/task-tracker/internal/handler"
 	"github.com/egocucumber/task-tracker/internal/model"
 	"github.com/egocucumber/task-tracker/internal/service"
-	"github.com/gin-gonic/gin"
-	"github.com/golang-jwt/jwt/v5"
 )
 
 const testSecret = "test-jwt-secret"

@@ -1,4 +1,4 @@
-module github.com/yourusername/task-tracker
+module github.com/egocucumber/task-tracker
 
 go 1.23
 

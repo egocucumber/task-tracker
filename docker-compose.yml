@@ -6,7 +6,7 @@ services:
     environment:
       PORT: "8080"
       POSTGRES_URL: postgres://postgres:postgres@postgres:5432/tasktracker?sslmode=disable
-      JWT_SECRET: super-secret-change-in-prod
+      JWT_SECRET: ${JWT_SECRET}
       JWT_EXPIRY_HOURS: "24"
     depends_on:
       postgres:

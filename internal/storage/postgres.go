@@ -6,10 +6,10 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/egocucumber/task-tracker/internal/model"
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgconn"
 	"github.com/jackc/pgx/v5/pgxpool"
+	"github.com/egocucumber/task-tracker/internal/model"
 )
 
 type Store struct {

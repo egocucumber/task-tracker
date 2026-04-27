@@ -5,9 +5,9 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/egocucumber/task-tracker/internal/service"
 	"github.com/gin-gonic/gin"
 	"github.com/golang-jwt/jwt/v5"
+	"github.com/egocucumber/task-tracker/internal/service"
 )
 
 const userIDKey = "userID"

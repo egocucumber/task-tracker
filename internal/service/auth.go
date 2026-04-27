@@ -6,9 +6,9 @@ import (
 	"fmt"
 	"time"
 
+	"github.com/golang-jwt/jwt/v5"
 	"github.com/egocucumber/task-tracker/internal/model"
 	"github.com/egocucumber/task-tracker/internal/storage"
-	"github.com/golang-jwt/jwt/v5"
 	"golang.org/x/crypto/bcrypt"
 )
 
